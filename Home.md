@@ -1,1 +1,1 @@
-Bienvenidos a esta wiki que tiene como objetivo hacer una referencia propia durante mi aprendizaje de GM y GML.
+Bienvenidos a esta wiki que tiene como objetivo crear una referencia propia durante mi aprendizaje de GM y GML.
