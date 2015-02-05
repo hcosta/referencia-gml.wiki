@@ -36,10 +36,10 @@
 * bbox_top / bbox_bottom
 
 ### Variables en otras instancias
-* obj_nombre.<variable>
-* other.<variable>
-* all.<variable>
-* global.<variable>
+* obj_nombre.variable
+* other.variable
+* all.variable
+* global.variable
 
 ### Variables globales
 * score
