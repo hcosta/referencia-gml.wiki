@@ -5,4 +5,4 @@ Bienvenidos a esta wiki que tiene como objetivo crear una referencia propia dura
 3. [Plataformas](https://github.com/hcosta/referencia-gml/wiki/3.-Plataformas)
 4. [Cartas](https://github.com/hcosta/referencia-gml/wiki/4.-Cartas)
 5. [Logic Challenges](https://github.com/hcosta/referencia-gml/wiki/5.-Logic-Challenges)
-6. [Logic Challenges](https://github.com/hcosta/referencia-gml/wiki/6.-Físicas)
+6. [Físicas](https://github.com/hcosta/referencia-gml/wiki/6.-Físicas)
